@@ -1,0 +1,7 @@
+.env
+app1.py
+test.py
+main.py
+node_modules/
+__pycache__/
+*.pyc
